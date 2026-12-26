@@ -1,0 +1,43 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#164E63"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+
+  <circle cx="1000" cy="140" r="190" fill="#22D3EE" opacity=".08"/>
+
+  <g stroke="#67E8F9" stroke-width="2" opacity=".4" fill="none">
+    <path d="M800 60 L930 120 L1080 65 L1150 160 L1000 235 L850 200 L930 120"/>
+    <path d="M800 60 L850 200 M930 120 L1000 235 M1080 65 L1000 235"/>
+  </g>
+
+  <g fill="#67E8F9">
+    <circle cx="800" cy="60" r="7"/>
+    <circle cx="930" cy="120" r="7"/>
+    <circle cx="1080" cy="65" r="7"/>
+    <circle cx="1150" cy="160" r="7"/>
+    <circle cx="1000" cy="235" r="7"/>
+    <circle cx="850" cy="200" r="7"/>
+  </g>
+
+  <text x="75" y="78" fill="#67E8F9" font-size="22" letter-spacing="3" font-family="Arial">
+    ARTIFICIAL INTELLIGENCE
+  </text>
+
+  <text x="75" y="155" fill="#FFFFFF" font-size="62" font-weight="bold" font-family="Arial">
+    Anamika Yadav
+  </text>
+
+  <text x="78" y="207" fill="#67E8F9" font-size="27" font-family="Arial">
+    AI/ML + GENERATIVE AI ENGINEER
+  </text>
+
+  <text x="78" y="253" fill="#CBD5E1" font-size="20" font-family="Arial">
+    Python | Machine Learning | NLP | LLMs | RAG | Data Science
+  </text>
+</svg>
